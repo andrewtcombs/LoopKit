@@ -314,9 +314,11 @@ public struct StoredDosingDecision {
 
     public struct Settings: Codable, Equatable {
         public let syncIdentifier: UUID
+        public let dosingEnabled: Bool?
 
-        public init(syncIdentifier: UUID) {
+        public init(syncIdentifier: UUID, dosingEnabled: Bool? = nil) {
             self.syncIdentifier = syncIdentifier
+            self.dosingEnabled = dosingEnabled
         }
     }
 
